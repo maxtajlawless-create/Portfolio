@@ -1,0 +1,212 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-size: 15pt;
+    background-color: #2C1951FA;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: #2C1951FA;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(20px);
+    opacity: 0.9;
+}
+.mathias, .dordjie{
+    color: hsla(260, 54%, 0%, 0.45);
+    font-weight: bold;
+    margin-left: 10px;
+}
+.dordjie{
+    text-decoration: overline;
+    font-size: 27px;
+}
+.mathias{
+    margin-left: 14px;
+}
+.dropdown{
+    position: absolute;
+    margin: -40px 0 0 220px;
+}
+.dropdownbtn{
+    width: 60px;
+    height: 40px;
+    background-color: transparent;
+    border-radius: 10px;
+    border: none;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+}
+.dropdownbtn:hover{
+    box-shadow: 0 0 15px blue;
+}
+.drop_content{
+    display: none;
+    background-color: white;
+    padding: 19px 7px;
+    z-index: 1;
+    border-radius: 10px;
+    opacity: 0.8;
+}
+.drop_content a{
+    text-decoration: none;
+    color: violet;
+    margin-right: 60px;
+    font-weight: bold;
+}
+.dropdown:hover .drop_content{
+    display: block;
+}
+a:hover {
+    text-decoration: underline;
+    color: green;
+}
+.my_pic{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.my_p{
+    width: 290px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px 20px rgba(76, 37, 106, 1)
+}
+figure, #about, #projects, #contact, footer{
+    padding: 40px;
+}
+.intro{
+    margin-top: 50px;
+    font-size: 23pt;
+}
+.intro_v{
+    font-size: 15px;
+}
+.contact{
+    margin-top: 40px;
+    width: 300px;
+    margin-left: 25px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgba(76, 37, 106, 1);
+    border: none;
+    color: white;
+    box-shadow: 0 0 30px  rgba(120, 57, 169, 1);
+}
+.about_intro{
+    margin-top: 20px;
+}
+.my_pi{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+.my_p2{
+    width: 290px;
+    border-radius: 50%;
+    box-shadow: 0 0 30px 20px rgba(76, 37, 106, 1)
+}
+.one{
+    box-shadow: 4px 10px 10px 9px rgba(136, 69, 186, 1) ;  
+    margin-top: 40px;
+    padding: 10px 3px 10px 3px;
+    border-radius: 10px;
+}
+.two{
+    box-shadow: 4px 10px 10px 9px rgba(136, 69, 186, 1) ;  
+    margin-top: 40px;
+    padding: 10px 3px 10px 3px;
+    border-radius: 10px;
+}
+.three{
+    box-shadow: 4px 10px 10px 9px rgba(136, 69, 186, 1) ;  
+    margin-top: 40px;
+    padding: 10px 3px 10px 3px;
+    border-radius: 10px;
+}
+.four{
+    box-shadow: 4px 10px 10px 9px rgba(136, 69, 186, 1) ;  
+    margin-top: 40px;
+    padding: 10px 3px 10px 3px;
+    border-radius: 10px;
+}
+#contact{
+    margin-top: 50px;
+}
+fieldset{
+    padding: 80px 30px;
+    border-radius: 20px;
+    box-shadow: 0 30px 75px 0 rgba(116, 80, 183, 0.95);
+}
+input{
+    width: 250px;
+    height: 40px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    background-color: rgba(37, 18, 72, 1);
+    margin-top: 10px;
+    box-shadow: 0 0 10px 0 rgba(83, 50, 145, 1);
+    border: solid 1px rgba(83, 50, 145, 1);
+    padding: 0 25px 0 25px;
+}
+.message{
+    height: 100px;
+}
+.contact2{
+    margin-left: 20px;
+}
+input[type="submit"]{
+    margin-left: 60px;
+    margin-top: 30px;
+    width: 200px;
+    background-color: rgba(116, 80, 183, 0.95);
+    color: white;
+    font-weight: bold;
+    height: 50px;
+}
+input[type="submit"]:hover{
+    background-color: rgba(106, 29, 12, 0.95);
+    color: darkgreen;
+}
+.foot2, .foot3, .foot4{
+    margin-left: 7px;
+    margin-top: 40px;
+}
+.foot1 img{
+    width: 27px;
+    height: 23px;
+}
+.foot1{
+    box-shadow: 0 0 10px 2px red;
+}
+.foot2 img{
+    width: 27px;
+    height: 23px;
+}
+.foot2{
+    box-shadow: 0 0 10px 5px blue;   
+}
+.foot3 img{
+    width: 27px;
+    height: 23px;
+}
+.foot3{
+    box-shadow: 0 0 10px 5px green;
+}
+.foot4 img{
+    width: 27px;
+    height: 24px;
+    box-shadow: 0 0 10px 5px yellow;
+}
+.buttons{
+    margin-left: 90px;
+}
